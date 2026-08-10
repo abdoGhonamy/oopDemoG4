@@ -1,0 +1,14 @@
+/home/abdelbadea/API/OOP/Bank/bin/Debug/net10.0/Bank
+/home/abdelbadea/API/OOP/Bank/bin/Debug/net10.0/Bank.deps.json
+/home/abdelbadea/API/OOP/Bank/bin/Debug/net10.0/Bank.runtimeconfig.json
+/home/abdelbadea/API/OOP/Bank/bin/Debug/net10.0/Bank.dll
+/home/abdelbadea/API/OOP/Bank/bin/Debug/net10.0/Bank.pdb
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.GeneratedMSBuildEditorConfig.editorconfig
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.AssemblyInfoInputs.cache
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.AssemblyInfo.cs
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.csproj.CoreCompileInputs.cache
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.dll
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/refint/Bank.dll
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.pdb
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.genruntimeconfig.cache
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/ref/Bank.dll

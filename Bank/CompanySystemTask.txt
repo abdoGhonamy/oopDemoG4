@@ -1,0 +1,147 @@
+================================================================================
+              Company Management System - OOP Practice Task (C#)
+================================================================================
+
+OBJECTIVE:
+----------
+Build a simple Company Management System using Object-Oriented Programming 
+concepts in C#. The system manages a Company, its Departments, Employees, 
+and their relationships.
+
+This task covers the same OOP concepts demonstrated in the Bank System demo:
+  - Classes & Objects
+  - Fields (private backing fields)
+  - Properties (Auto-Properties, Full Properties with validation)
+  - Read-Only / Computed Properties (Expression-bodied members)
+  - Constructors (Parameterized & Default)
+  - Methods (Behavior)
+  - Navigation Properties (object references between classes)
+  - Collections (List<T>) for one-to-many relationships
+  - Regions (#region) for code organization
+  - Exception Handling (try-catch)
+  - Guid for generating unique IDs
+
+
+================================================================================
+                            CLASSES TO CREATE
+================================================================================
+
+
+1. Employee Class (Employee.cs)
+-------------------------------
+   
+   Fields:
+   -------
+   - _salary (private decimal) — backing field for Salary
+
+   Properties:
+   -----------
+   - Id          (string, auto-property)
+   - FirstName   (string, auto-property)
+   - LastName    (string, auto-property)
+   - FullName    (read-only, computed) => returns "FirstName LastName"
+   - Email       (string, auto-property)
+   - PhoneNumber (string, auto-property)
+   - Salary      (decimal, full property with validation: only set if value > 0,
+                   otherwise print "Invalid salary")
+   - Department  (Department, auto-property) — Navigation Property 
+                   (reference to which department this employee belongs to)
+
+   Constructors:
+   -------------
+   - Parameterized Constructor: takes id, firstName, lastName, email, phoneNumber
+   - Default Constructor: prints "New Employee object created"
+
+   Methods:
+   --------
+   - RaiseSalary(decimal amount): increases salary if amount > 0
+   - DeductSalary(decimal amount): decreases salary if current salary >= amount,
+                                    otherwise print "Insufficient salary for deduction"
+
+
+2. Department Class (Department.cs)
+-----------------------------------
+
+   Properties:
+   -----------
+   - DepartmentName (string, auto-property)
+   - Employees      (List<Employee>, initialized to new empty list) 
+                      — one department has many employees
+
+   Constructors:
+   -------------
+   - Parameterized Constructor: takes departmentName
+
+   Methods:
+   --------
+   - AddEmployee(Employee emp): adds an employee to the Employees list.
+     Use try-catch, return true on success, false on failure.
+
+
+3. Company Class (Company.cs)
+-----------------------------
+
+   Properties:
+   -----------
+   - CompanyName  (string, auto-property)
+   - Departments  (List<Department>, initialized to new empty list)
+   - Employees    (List<Employee>, initialized to new empty list)
+                    — all employees across all departments
+
+   Constructors:
+   -------------
+   - Parameterized Constructor: takes companyName
+
+   Methods:
+   --------
+   - HireEmployee(decimal initialSalary, Employee emp, Department dept): 
+       • Validates that initialSalary > 3000 (minimum salary policy), 
+         if not → return false
+       • Sets emp.Salary to initialSalary
+       • Generates a unique Id using Guid and assigns it to emp.Id
+       • Sets emp.Department to dept (navigation property link)
+       • Adds emp to dept.Employees list
+       • Adds emp to the company-wide Employees list
+       • If dept is not already in Departments list, add it
+       • Returns true on success
+
+
+4. Program Class (Program.cs)
+-----------------------------
+   
+   In Main method:
+   - Create a Company object (e.g., "TechCorp")
+   - Create a Department object (e.g., "Engineering")
+   - Create an Employee object with their personal info
+   - Call HireEmployee() on the company to hire the employee 
+     into the department with an initial salary
+   - Print whether hiring was successful or not
+
+
+================================================================================
+                         OOP CONCEPTS SUMMARY
+================================================================================
+
+  Concept                   | Where It Appears
+  --------------------------|-------------------------------------------------
+  Classes & Objects         | Employee, Department, Company, Program
+  Private Fields            | _salary in Employee
+  Full Properties           | Salary (with validation in get/set)
+  Auto-Properties           | Id, FirstName, LastName, Email, PhoneNumber, etc.
+  Computed Properties       | FullName => "FirstName LastName"
+  Constructors              | Parameterized & Default in Employee; 
+                            | Parameterized in Department & Company
+  Methods                   | RaiseSalary, DeductSalary, AddEmployee, 
+                            | HireEmployee
+  Navigation Properties     | Employee.Department, Department.Employees
+  Collections (List<T>)     | Department.Employees, Company.Departments, 
+                            | Company.Employees
+  Exception Handling        | try-catch in AddEmployee
+  Guid                      | Generating unique employee IDs in HireEmployee
+  #region                   | Organize code into Fields, Properties, 
+                            | Constructors, Methods sections
+
+
+================================================================================
+                               GOOD LUCK!
+================================================================================
