@@ -12,3 +12,8 @@
 /home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.pdb
 /home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.genruntimeconfig.cache
 /home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/ref/Bank.dll
+/home/abdelbadea/API/OOP/Bank/bin/Debug/net10.0/DataAccessLayer.dll
+/home/abdelbadea/API/OOP/Bank/bin/Debug/net10.0/DataAccessLayer.pdb
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.csproj.AssemblyReference.cache
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.sourcelink.json
+/home/abdelbadea/API/OOP/Bank/obj/Debug/net10.0/Bank.csproj.Up2Date

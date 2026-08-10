@@ -4,7 +4,7 @@ public class SavingAccount:BankAccount
 {
   public decimal InterestRatePerYear { get; set; } = 0.2m;
 
-  public SavingAccount(decimal balance, string accountNumber, Client owner):base(balance, accountNumber, owner)
+  public SavingAccount(decimal balance, Client owner):base(balance, owner)
   {
       
   }
