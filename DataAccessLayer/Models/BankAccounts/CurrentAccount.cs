@@ -1,6 +1,6 @@
 namespace Bank;
 
-public class CurrentAccount:BankAccount
+public sealed class CurrentAccount:BankAccount
 {
     public decimal OverdraftLimit { get; set; } = 1000m;
 

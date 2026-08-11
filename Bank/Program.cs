@@ -8,7 +8,9 @@ class Program
     
     static void Main(string[] args)
     {
-          
+
+
+      
      Bank bank = new Bank("BankMasr");
      Client cst = new Client("123453", "ahmed", "mahmoud", "abdo@gmail.com","01067610535");
      bank.CreateNewAccount(10000, cst, "saving");
@@ -22,6 +24,17 @@ class Program
      {
          Console.WriteLine(cstBankAccount.AccountNumber);
      }
+
+     SavingAccount sv = new SavingAccount(34, Guid.NewGuid(), cst);
+
+     void Interset(IIntersetCalc svv)
+     {
+         svv.CalculateBalanceInterstRate();
+     }
+
      
+
+
+
     }
 }

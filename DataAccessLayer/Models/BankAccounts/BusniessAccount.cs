@@ -33,7 +33,11 @@ public class BusniessAccount :BankAccount
     {
         if (amount <= DailyLimit)
         {
-            base.withdraw(amount);
+            if (Balance >= amount)
+            {
+                Balance -= amount;
+            }
+            else Console.WriteLine("Insufficient balance");
         }
     }
 }

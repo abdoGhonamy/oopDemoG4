@@ -1,6 +1,6 @@
 namespace Bank;
 
-public class SavingAccount:BankAccount
+public class SavingAccount:BankAccount,IIntersetCalc
 {
   public decimal InterestRatePerYear { get; set; } = 0.2m;
 
@@ -19,6 +19,14 @@ public class SavingAccount:BankAccount
     
   }
   
+  public override  void withdraw(decimal amount)
+  {
+      if (Balance >= amount)
+      {
+          Balance -= amount;
+      }
+      else Console.WriteLine("Insufficient balance");
+  }
   
   
   

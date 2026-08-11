@@ -1,6 +1,6 @@
 namespace Bank;
 
-public class BankAccount
+public abstract class BankAccount :IAccountsBasicOp
 {
     
     //data
@@ -74,19 +74,13 @@ public class BankAccount
             Balance += amount;
         else Console.WriteLine("Invalid amount");
     }
-    
-    public virtual void withdraw(decimal amount)
-    {
-        if (Balance >= amount)
-        {
-            Balance -= amount;
-        }
-        else Console.WriteLine("Insufficient balance");
-    }
-  
+
+    public abstract void withdraw(decimal amount);
+
+
 
     #endregion
-    
-    
-    
+
+
+
 } 
