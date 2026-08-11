@@ -31,13 +31,13 @@ public class Bank
         if (intialDeposit < 1000) return false;
         if (accountType == "Saving".ToLower())
         {
-            string id =  Guid.NewGuid().ToString();
-            SavingAccount svAcc = new SavingAccount(intialDeposit,id ,cst);
+           
+            SavingAccount svAcc = new SavingAccount(intialDeposit, Guid.NewGuid() ,cst);
             cst.BankAccounts.Add(svAcc);
         }else if (accountType == "Current".ToLower())
         {
-            string id =  Guid.NewGuid().ToString();
-            CurrentAccount cuAcc = new CurrentAccount(intialDeposit,id ,cst);
+           
+            CurrentAccount cuAcc = new CurrentAccount(intialDeposit, Guid.NewGuid() ,cst);
             cst.BankAccounts.Add(cuAcc);
         }
         else

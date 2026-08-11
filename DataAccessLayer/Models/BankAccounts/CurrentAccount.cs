@@ -5,7 +5,7 @@ public class CurrentAccount:BankAccount
     public decimal OverdraftLimit { get; set; } = 1000m;
 
 
-    public CurrentAccount(decimal balance, Client owner): base(balance, owner)
+    public CurrentAccount(decimal balance,Guid id, Client owner): base(balance,id, owner)
     {
       
     }

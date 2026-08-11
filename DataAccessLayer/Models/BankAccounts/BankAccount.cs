@@ -32,7 +32,7 @@ public class BankAccount
         }
     }
 //Auto Properties
-    public Guid AccountNumber { get; set; } = new Guid();
+    public Guid AccountNumber { get; set; }
 
 
     public  Client Owner { set; get; } //navigation Properties 
@@ -49,10 +49,10 @@ public class BankAccount
 
     #region Constructors
 
-    public BankAccount(decimal balance, Client owner)
+    public BankAccount(decimal balance,Guid accountNumber, Client owner)
     {
         Balance = balance;
-        
+        AccountNumber = accountNumber;
         Owner = owner;
     }
 
